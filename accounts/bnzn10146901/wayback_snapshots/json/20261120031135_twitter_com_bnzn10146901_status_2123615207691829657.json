@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1589135845834993665",
+    "conversation_id": "2123426377131294990",
+    "created_at": "2026-11-20T03:11:35.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T04:11:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123615207691829657"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1450772966615105536",
+          "start": 0,
+          "username": "Lindyyyyfur"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123615207691829657",
+    "in_reply_to_user_id": "1450772966615105536",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123426377131294990",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lindyyyyfur 😋👍"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1589135845834993665",
+        "conversation_id": "2123426377131294990",
+        "created_at": "2026-11-20T03:11:35.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T04:11:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123615207691829657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1450772966615105536",
+              "start": 0,
+              "username": "Lindyyyyfur"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123615207691829657",
+        "in_reply_to_user_id": "1450772966615105536",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123426377131294990",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lindyyyyfur 😋👍"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1450772966615105536",
+        "conversation_id": "2123426377131294990",
+        "created_at": "2026-11-19T14:41:14.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:41:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123426377131294990"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123426377131294990",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3052,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "ok我会视奸别人主页关注和回复来判断此人的淫商和审美"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-06T06:01:35.000Z",
+        "description": "od︱互fo︱pjsk重度依赖︱音游重度患者︱infj︱喜欢美食︱给我发私信看见了就秒fo(☆^ー^☆)",
+        "id": "1589135845834993665",
+        "is_identity_verified": false,
+        "location": "-18cm",
+        "most_recent_tweet_id": "2123615207691829657",
+        "name": "笨簪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589135845834993665/1775808705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042515696677195776/vLiJvmh8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 601,
+          "like_count": 308,
+          "listed_count": 1,
+          "media_count": 57,
+          "tweet_count": 1352
+        },
+        "url": "",
+        "username": "bnzn10146901",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-20T10:36:52.000Z",
+        "description": "每天都好困的Brat ｜INTP",
+        "id": "1450772966615105536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123428266296139783",
+        "name": "Lindyyyy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1450772966615105536/1794825032",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122275894085419008/FuxqSInk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3933,
+          "following_count": 26,
+          "like_count": 47,
+          "listed_count": 9,
+          "media_count": 1,
+          "tweet_count": 85
+        },
+        "url": "",
+        "username": "Lindyyyyfur",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

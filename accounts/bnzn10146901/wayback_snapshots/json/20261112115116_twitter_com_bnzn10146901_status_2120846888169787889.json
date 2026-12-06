@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1589135845834993665",
+    "conversation_id": "2120827544622481776",
+    "created_at": "2026-11-12T11:51:16.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T12:51:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120846888169787889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1813768883540725760",
+          "start": 0,
+          "username": "ye_and_yae"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120846888169787889",
+    "in_reply_to_user_id": "1813768883540725760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120827544622481776",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ye_and_yae 把我家监控拆了😡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1589135845834993665",
+        "conversation_id": "2120827544622481776",
+        "created_at": "2026-11-12T11:51:16.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:51:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120846888169787889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1813768883540725760",
+              "start": 0,
+              "username": "ye_and_yae"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120846888169787889",
+        "in_reply_to_user_id": "1813768883540725760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120827544622481776",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ye_and_yae 把我家监控拆了😡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1813768883540725760",
+        "conversation_id": "2120827544622481776",
+        "created_at": "2026-11-12T10:34:24.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:34:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120827544622481776"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120827544622481776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "兄弟们，说个我最近约会时碰到的离谱事儿。那天赴约见到的小姐姐，一开口声音软乎乎的特别好听，可点开社交软件看她的头像，画风却格外奇怪，我盯着看了半天都没琢磨明白头像上那几道花里胡哨的条纹到底是什么来头。\n后来相处下来我还发现不少让我摸不着头脑的细节：她特别痴迷音游，包里总装着一管气味古怪的凝胶，天天都要往手上抹；还有个从不离身的粉色药盒，上面印着奇怪的螺旋图案，她每天都要按时从里面拿出药吃。更有意思的是她还有个怪癖，对一个软乎乎的鲨鱼玩偶格外宝贝，就连晚上睡觉都要把它紧紧夹在怀里才睡得着。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 305,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "兄弟们，说个我最近约会时碰到的离谱事儿。那天赴约见到的小姐姐，一开口声音软乎乎的特别好听，可点开社交软件看她的头像，画风却格外奇怪，我盯着看了半天都没琢磨明白头像上那几道花里胡哨的条纹到底是什么来头。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-06T06:01:35.000Z",
+        "description": "od︱互fo︱pjsk重度依赖︱音游重度患者︱infj︱喜欢美食︱给我发私信看见了就秒fo(☆^ー^☆)",
+        "id": "1589135845834993665",
+        "is_identity_verified": false,
+        "location": "-18cm",
+        "most_recent_tweet_id": "2120846888169787889",
+        "name": "笨簪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589135845834993665/1775808705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042515696677195776/vLiJvmh8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 602,
+          "like_count": 304,
+          "listed_count": 1,
+          "media_count": 57,
+          "tweet_count": 1352
+        },
+        "url": "",
+        "username": "bnzn10146901",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-18T02:54:44.000Z",
+        "description": "MT？║0126║172/55║航天 二次元 画画 （都是略知皮毛）║网络社牛现实社恐║最最最好的朋友@yena_official0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 51,
+                "username": "yena_official0"
+              }
+            ]
+          }
+        },
+        "id": "1813768883540725760",
+        "is_identity_verified": false,
+        "location": "天津省广州市河北县衡水村",
+        "most_recent_tweet_id": "2120841978804084765",
+        "name": "爱晔",
+        "pinned_tweet_id": "2113225415334760852",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813768883540725760/1793689216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117539328796880896/7AO3q506_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3126,
+          "following_count": 1670,
+          "like_count": 17758,
+          "listed_count": 2,
+          "media_count": 1043,
+          "tweet_count": 7214
+        },
+        "url": "",
+        "username": "ye_and_yae",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1589135845834993665",
+    "conversation_id": "2124376399696011450",
+    "created_at": "2026-11-23T00:08:09.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T01:08:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124656209567347107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1746353897403498496",
+          "start": 0,
+          "username": "wuyan_sleeeepy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124656209567347107",
+    "in_reply_to_user_id": "1746353897403498496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124376399696011450",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wuyan_sleeeepy 我确实该睡觉了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1589135845834993665",
+        "conversation_id": "2124376399696011450",
+        "created_at": "2026-11-23T00:08:09.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T01:08:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124656209567347107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1746353897403498496",
+              "start": 0,
+              "username": "wuyan_sleeeepy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124656209567347107",
+        "in_reply_to_user_id": "1746353897403498496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124376399696011450",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wuyan_sleeeepy 我确实该睡觉了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1746353897403498496",
+        "conversation_id": "2124376399696011450",
+        "created_at": "2026-11-22T05:36:17.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T06:36:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124376399696011450"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124376399696011450",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 360,
+          "impression_count": 478151,
+          "like_count": 7402,
+          "quote_count": 48,
+          "reply_count": 332,
+          "retweet_count": 532
+        },
+        "reply_settings": "everyone",
+        "text": "妈的刚刚想洗下包皮，结果一翻包皮，把我整个人都套进去了，现在才从包皮里爬出来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-06T06:01:35.000Z",
+        "description": "od︱互fo︱pjsk重度依赖︱音游重度患者︱infj︱喜欢美食︱给我发私信看见了就秒fo(☆^ー^☆)",
+        "id": "1589135845834993665",
+        "is_identity_verified": false,
+        "location": "-18cm",
+        "most_recent_tweet_id": "2124656209567347107",
+        "name": "笨簪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589135845834993665/1775808705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042515696677195776/vLiJvmh8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 350,
+          "following_count": 598,
+          "like_count": 317,
+          "listed_count": 1,
+          "media_count": 57,
+          "tweet_count": 1357
+        },
+        "url": "",
+        "username": "bnzn10146901",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-14T02:10:02.000Z",
+        "description": "什么都没有(˘•ω•˘)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wusanshui1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wusanshui1",
+                "start": 0,
+                "url": "https://t.co/V5qr5fjp0m"
+              }
+            ]
+          }
+        },
+        "id": "1746353897403498496",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2124376399696011450",
+        "name": "三水水水",
+        "pinned_tweet_id": "1962571532879659324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1746353897403498496/1753579898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045466534672531456/-RZJyMKU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 328,
+          "like_count": 36211,
+          "listed_count": 1,
+          "media_count": 581,
+          "tweet_count": 6489
+        },
+        "url": "https://t.co/V5qr5fjp0m",
+        "username": "wuyan_sleeeepy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

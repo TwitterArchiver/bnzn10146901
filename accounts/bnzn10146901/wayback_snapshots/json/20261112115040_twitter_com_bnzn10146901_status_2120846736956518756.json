@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1589135845834993665",
+    "conversation_id": "2120846736956518756",
+    "created_at": "2026-11-12T11:50:40.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T12:50:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120846736956518756"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "167115992",
+          "start": 3,
+          "username": "heyyosoyale"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120846736956518756",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 39752
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120563365139640788",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @heyyosoyale: Pinche  planeta aburrido, sin dragones, ni elfos, magos ni nada, puro pndejo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1589135845834993665",
+        "conversation_id": "2120846736956518756",
+        "created_at": "2026-11-12T11:50:40.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T12:50:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120846736956518756"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "167115992",
+              "start": 3,
+              "username": "heyyosoyale"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120846736956518756",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 39752
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120563365139640788",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @heyyosoyale: Pinche  planeta aburrido, sin dragones, ni elfos, magos ni nada, puro pndejo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "167115992",
+        "conversation_id": "2120563365139640788",
+        "created_at": "2026-11-11T17:04:39.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120563365139640788"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120563365139640788",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6538,
+          "impression_count": 3584532,
+          "like_count": 182458,
+          "quote_count": 1412,
+          "reply_count": 1764,
+          "retweet_count": 39752
+        },
+        "reply_settings": "everyone",
+        "text": "Pinche  planeta aburrido, sin dragones, ni elfos, magos ni nada, puro pndejo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-06T06:01:35.000Z",
+        "description": "od︱互fo︱pjsk重度依赖︱音游重度患者︱infj︱喜欢美食︱给我发私信看见了就秒fo(☆^ー^☆)",
+        "id": "1589135845834993665",
+        "is_identity_verified": false,
+        "location": "-18cm",
+        "most_recent_tweet_id": "2120846736956518756",
+        "name": "笨簪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589135845834993665/1775808705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042515696677195776/vLiJvmh8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 356,
+          "following_count": 602,
+          "like_count": 304,
+          "listed_count": 1,
+          "media_count": 57,
+          "tweet_count": 1351
+        },
+        "url": "",
+        "username": "bnzn10146901",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-15T20:04:58.000Z",
+        "description": "Todo empezó el 2 de Abril de 1994......",
+        "id": "167115992",
+        "is_identity_verified": false,
+        "location": "tijuana",
+        "most_recent_tweet_id": "2120781075823972579",
+        "name": "Alejandra MA.",
+        "pinned_tweet_id": "2097480981024252409",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/167115992/1679468886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120770017805365248/1L-voYTr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 976,
+          "following_count": 2063,
+          "like_count": 20146,
+          "listed_count": 1,
+          "media_count": 442,
+          "tweet_count": 23673
+        },
+        "url": "",
+        "username": "heyyosoyale",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
