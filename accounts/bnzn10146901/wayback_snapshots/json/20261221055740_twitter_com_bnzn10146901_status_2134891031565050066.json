@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1589135845834993665",
+    "conversation_id": "2134647138303009043",
+    "created_at": "2026-12-21T05:57:40.000Z",
+    "display_text_range": [
+      13,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T06:57:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134891031565050066"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2664840966",
+          "start": 0,
+          "username": "a1120187760"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134891031565050066",
+    "in_reply_to_user_id": "2664840966",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134647138303009043",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@a1120187760 我直接上去就是一个👇👆\n顺便问问对面多大然后触发酱味大鸡\n对面直接疑惑变成凑企鹅\nHey？🐧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2014,
+        "media_key": "3_2134647123165732864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ_KP6kaYAAS27q.jpg",
+        "width": 1080
+      },
+      {
+        "height": 3144,
+        "media_key": "3_2134647130581331968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ_KQWMbcAAgdOJ.jpg",
+        "width": 1073
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1589135845834993665",
+        "conversation_id": "2134647138303009043",
+        "created_at": "2026-12-21T05:57:40.000Z",
+        "display_text_range": [
+          13,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T06:57:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134891031565050066"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2664840966",
+              "start": 0,
+              "username": "a1120187760"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134891031565050066",
+        "in_reply_to_user_id": "2664840966",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134647138303009043",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@a1120187760 我直接上去就是一个👇👆\n顺便问问对面多大然后触发酱味大鸡\n对面直接疑惑变成凑企鹅\nHey？🐧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134647123165732864",
+            "3_2134647130581331968"
+          ]
+        },
+        "author_id": "2664840966",
+        "conversation_id": "2134647138303009043",
+        "created_at": "2026-12-20T13:48:32.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T14:48:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134647138303009043"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "在美国、加拿大、英国、澳洲，打开网页就能匿名匹配陌生人聊天，一起玩五子棋、你画我猜、大话骰。无需注册，无需下载。仅限 18 岁以上。",
+              "display_url": "nihaostranger.com",
+              "end": 23,
+              "expanded_url": "https://nihaostranger.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2134857525409337344/HkAETLFR?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2134857525409337344/HkAETLFR?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "nihao stranger | 匿名聊天，边聊边玩",
+              "unwound_url": "https://nihaostranger.com",
+              "url": "https://t.co/KSpT754sFS"
+            },
+            {
+              "display_url": "pic.x.com/hMHHhkw41K",
+              "end": 68,
+              "expanded_url": "https://x.com/a1120187760/status/2134647138303009043/photo/1",
+              "media_key": "3_2134647123165732864",
+              "start": 45,
+              "url": "https://t.co/hMHHhkw41K"
+            },
+            {
+              "display_url": "pic.x.com/hMHHhkw41K",
+              "end": 68,
+              "expanded_url": "https://x.com/a1120187760/status/2134647138303009043/photo/2",
+              "media_key": "3_2134647130581331968",
+              "start": 45,
+              "url": "https://t.co/hMHHhkw41K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134647138303009043",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2134647123165732864"
+          },
+          {
+            "media_key": "3_2134647130581331968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 8271,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/KSpT754sFS 到底谁在聊女孩子？我是来这下棋的吗？？？ https://t.co/hMHHhkw41K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-06T06:01:35.000Z",
+        "description": "od︱互fo︱pjsk重度依赖︱音游重度患者︱infj︱喜欢美食︱给我发私信看见了就秒fo(☆^ー^☆)",
+        "id": "1589135845834993665",
+        "is_identity_verified": false,
+        "location": "-18cm",
+        "most_recent_tweet_id": "2134891031565050066",
+        "name": "笨簪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589135845834993665/1775808705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042515696677195776/vLiJvmh8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 345,
+          "following_count": 593,
+          "like_count": 322,
+          "listed_count": 2,
+          "media_count": 57,
+          "tweet_count": 1361
+        },
+        "url": "",
+        "username": "bnzn10146901",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-21T04:01:44.000Z",
+        "description": "106",
+        "id": "2664840966",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2134888980495974579",
+        "name": "nagi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2664840966/1703771548",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1232484622824431618/zo4U0uPD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 85,
+          "like_count": 1868,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "a1120187760",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
